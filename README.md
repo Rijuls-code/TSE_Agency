@@ -1,6 +1,4 @@
-1. GitHub Repository
-```
-github https://github.com/Rijuls-code/TSE_Agency/tree/main
+1.Download the Zip file
 ```
 2. Install Dependencies
 ```
@@ -18,9 +16,18 @@ pnpm dev
 bun dev
 ```
 
+## Tech Stack
+
+- **Language:** JavaScript with Astro component files (`.astro`)
+- **Web framework:** Astro
+- **Styling:** Tailwind CSS v4, integrated through the Vite plugin; `tailwindcss-noise` adds noise utilities
+- **Build tooling:** Vite (through Astro)
+- **Additional integration:** Astro Sitemap
+- **Package manager:** npm (lockfile: `package-lock.json`)
+
 ## Author 
 ```
-Design and code is completely written by Rijul Singh.
+Design and code is completely written by Rijul Singh
 ```
 
 ## License
