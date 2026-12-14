@@ -29,5 +29,5 @@ export default defineConfig({
   },
 
   integrations: [sitemap()],
-  site: "https://grunge.pages.dev"
+  site: "https://tseagency.vercel.app"
 });
