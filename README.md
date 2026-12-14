@@ -1,6 +1,6 @@
 1. GitHub Repository
 ```
-github https://github.com/Rijuls-code/TSE_Agency/edit/main
+github https://github.com/Rijuls-code/TSE_Agency/tree/main
 ```
 2. Install Dependencies
 ```
